@@ -1,8 +1,12 @@
-# Hey, I'm Xyzrium 👋
+# Xyzrium
 
-Check out my bio [Here](https://mizzery.plutoniumnet.work)
+Just a guy who likes building things.
 
-## Development Stack
+[Website](https://mizzery.plutoniumnet.work) · [GitHub](https://github.com/xXmizzeryXx)
+
+---
+
+**Languages & Tools**
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
